@@ -5,7 +5,7 @@ kind = "app"
 category = "compression-and-archives"
 tags = ["backup", "restic", "recovery", "restore"]
 repo = "https://github.com/BackendCat/rattlic"
-description = "Makes backups in restic repositories without restic, restores files, searches all snapshots for a lost one, tests a repository for damage, and removes old snapshots and the packs that nothing needs, with a proof that no needed one goes. One static file. Early and unaudited."
+description = "Makes backups in restic repositories without restic, restores files, searches all snapshots for a lost one, tests a repository for damage and removes old snapshots. Pruning is proved to keep each piece that a listed snapshot needs, under a written model of the disk. One static file. Early and unaudited."
 platforms = ["linux"]
 
 [build]

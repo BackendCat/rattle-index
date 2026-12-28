@@ -5,7 +5,7 @@ kind = "crate"
 category = "graphics-and-media"
 tags = ["terminal", "braille", "drawing", "canvas", "tui", "3d"]
 repo = "https://github.com/BackendCat/raisedot"
-description = "Draws in the terminal: lines, filled shapes, pictures, film frames and simple 3D models, as Braille dots, coloured blocks or letters. Redraws only the cells that changed, and the update is proved to leave the new frame on the screen."
+description = "Draws in the terminal: lines, filled shapes, pictures, film frames and simple 3D models, as Braille dots, coloured blocks or letters. Later frames send only what changed, and that is proved to leave the new frame on the screen if it fits and every character is one column wide."
 platforms = ["linux"]
 
 [build]
